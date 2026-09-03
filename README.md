@@ -12,7 +12,7 @@ I enjoy building practical AI systems, solving challenging DSA problems, and und
 - 🎓 B.Tech in **Artificial Intelligence & Machine Learning**
 - 🔬 **Experience - Research Intern at IIT Roorkee**, worked on **traffic simulation, road safety, and data-driven vehicle behavior modeling**
 - 🤖 Interested in **Machine Learning, Deep Learning & Generative AI**
-- 🔬 Experience in building SLLMs from scratch
+- 🔬 Experience in building SLMs from scratch
 - 🧠 Strong interest in **LLMs, Transformers, RAG and NLP**
 - 💻 Solving **Data Structures & Algorithms** problems on LeetCode
 - 🛠️ Love building end-to-end machine learning and AI systems
