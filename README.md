@@ -70,22 +70,23 @@ Reimplemented **GPT-2 Small (124M parameters)** from scratch using PyTorch.
 
 ---
 
-### 👁️ AI Student Monitoring System
+### 🤖 ResolveIQ – Agentic AI Ticket Resolution System
 
-Computer vision system designed to analyze student attention using a webcam.
+AI-powered system that automates IT incident and change-request analysis using Agentic AI and Retrieval-Augmented Generation (RAG).
 
-**Technologies:** YOLOv8 • MediaPipe • OpenCV • Python
+**Technologies:** Python • LangGraph • Gemini • FastAPI • PostgreSQL • PGVector • Docker
 
-- Phone detection using YOLOv8
-- Face landmark detection using MediaPipe
-- Eye Aspect Ratio based eye-state detection
-- Gaze estimation
-- Distraction detection
-- Real-time monitoring
+- Multi-node agentic workflow using LangGraph
+- Automated ServiceNow incident and change-request analysis
+- RAG-based retrieval of similar historical IT tickets
+- Semantic search using embeddings and PGVector
+- Context-aware resolution recommendations using Gemini
+- FastAPI integration with ServiceNow webhooks and REST APIs
+- Background processing and database connection management
 
-🔗 **[View Project](https://github.com/Srushtinarwade/student-monitoring)**
+📊 **Evaluation:** 85% resolution success across 200 IT tickets.
 
----
+🔗 **[View Project](https://github.com/Srushtinarwade/ResolveIQ)**
 
 ## 📚 Currently Learning
 
